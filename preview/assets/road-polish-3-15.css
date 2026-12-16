@@ -22,11 +22,15 @@ html[data-road=on][data-theme=dark]{--bg:#05070a;--surface:#0d1117;--surface-alt
 
 /* Chegada e números grandes */
 .ck.road .ck-eta span{font-size:.8rem}
-.ck.road .ck-eta b{font-size:clamp(3rem,7vw,4.6rem)}
+.ck.road .ck-eta b{font-size:clamp(2.8rem,5.2vw,4.2rem)}
+.ck.road .ck-eta-side{min-width:0;flex:1}
 .ck.road .ck-eta-side strong{font-size:1.1rem}
 .ck.road .ck-eta-side small{font-size:.85rem}
 .ck.road .ck-float-alert b{font-size:1.05rem}
 .ck.road .ck-float-alert span{font-size:.92rem}
+
+/* Botão do mapa 3D sem clarão à noite */
+html[data-road=on][data-theme=dark] .ckmap-tools button:only-child{background:var(--surface);color:var(--text);border-color:var(--border)}
 
 /* Barra de ações: alvos grandes, ordem por uso, SOS fixo na ponta */
 .ck.road .ck-dock{justify-content:flex-start;gap:8px;padding:10px 12px max(10px,env(safe-area-inset-bottom))}
