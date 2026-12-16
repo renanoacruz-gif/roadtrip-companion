@@ -1,0 +1,45 @@
+/* RoadTrip 3.15: Modo Estrada para leitura de relance e correções de cor */
+
+/* Noite: preto de verdade, menos azul, âmbar como destaque */
+:root[data-theme=dark]{background:var(--bg)}
+html[data-road=on][data-theme=dark]{--bg:#05070a;--surface:#0d1117;--surface-alt:#161b22;--text:#f2f4f7;--muted:#a3adba;--border:#262c36;--accent:#ffb454;--accent-hover:#ffc57a;--accent-soft:#2b2214;--good:#7ee2b8;--warn:#ffd08a;--ds-sky-top:#05070a;--ds-sky-low:#05070a;--ds-ember:#ffb454;--ds-glass:color-mix(in srgb,#0d1117 88%,transparent);--ds-glass-line:#ffffff1f;--map-bg:#05070a;--error:#ff6b5e;--error-bg:#3a1512;--glass:#0d1117f0;background:var(--bg)}
+
+/* Mapa ocupa a tela toda, sem a faixa de céu */
+.ck.road .ck-stage{background:var(--surface-alt)}
+
+/* Próxima parada: o maior texto da tela */
+.ck.road .ck-next{max-width:min(72%,480px);gap:4px;padding:18px 22px;top:16px;left:16px}
+.ck.road .ck-next span{font-size:.78rem;letter-spacing:.1em}
+.ck.road .ck-next b{white-space:normal;font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.12}
+.ck.road .ck-next em{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.ck.road .ck-nav{gap:10px;margin-top:12px}
+.ck.road .ck-nav a{min-height:58px;padding:0 24px;font-size:1.05rem;border-radius:14px}
+
+/* Status discreto em linha; Sair separado dos indicadores */
+.ck.road .ck-status{grid-auto-flow:column;align-items:center;gap:6px;top:16px;right:16px}
+.ck.road .ck-pill{opacity:.85}
+.ck.road .ck-exit{min-height:48px;margin-left:10px;padding:8px 16px;font-size:.9rem;font-weight:650;background:var(--surface);border:1px solid var(--border);color:var(--text)}
+
+/* Chegada e números grandes */
+.ck.road .ck-eta span{font-size:.8rem}
+.ck.road .ck-eta b{font-size:clamp(3rem,7vw,4.6rem)}
+.ck.road .ck-eta-side strong{font-size:1.1rem}
+.ck.road .ck-eta-side small{font-size:.85rem}
+.ck.road .ck-float-alert b{font-size:1.05rem}
+.ck.road .ck-float-alert span{font-size:.92rem}
+
+/* Barra de ações: alvos grandes, ordem por uso, SOS fixo na ponta */
+.ck.road .ck-dock{justify-content:flex-start;gap:8px;padding:10px 12px max(10px,env(safe-area-inset-bottom))}
+.ck.road .ck-dock button{min-width:100px;min-height:60px;font-size:1rem;border-radius:16px}
+.ck.road .ck-dock .dock-main{min-width:150px;background:var(--accent);color:var(--bg)}
+.ck.road .ck-dock .ck-sos{position:sticky;right:0;margin-left:auto;min-width:110px;box-shadow:-14px 0 14px var(--surface)}
+
+@media (orientation:portrait) and (width<700px){
+  .ck.road .ck-next{max-width:calc(100% - 32px)}
+  .ck.road .ck-status{top:auto;bottom:12px;right:12px}
+  .ck.road .ck-dock button{min-width:88px}
+}
+
+/* Correções de cor: item escolhido e linhas de menu legíveis ao tocar */
+nav.trip-nav .nav-button.selected:hover{background:var(--accent-soft);color:var(--accent)}
+.more-row:hover{background:var(--surface-alt);color:var(--text)}
