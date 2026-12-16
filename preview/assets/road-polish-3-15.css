@@ -24,7 +24,7 @@ html[data-road=on][data-theme=dark]{--bg:#05070a;--surface:#0d1117;--surface-alt
 .ck.road .ck-eta span{font-size:.8rem}
 .ck.road .ck-eta b{font-size:clamp(2.8rem,5.2vw,4.2rem)}
 .ck.road .ck-eta-side{min-width:0;flex:1}
-.ck.road .ck-eta-side strong{font-size:1.1rem}
+.ck.road .ck-eta-side strong{font-size:1.05rem;white-space:nowrap}
 .ck.road .ck-eta-side small{font-size:.85rem}
 .ck.road .ck-float-alert b{font-size:1.05rem}
 .ck.road .ck-float-alert span{font-size:.92rem}
@@ -41,6 +41,8 @@ html[data-road=on][data-theme=dark] .ckmap-tools button:only-child{background:va
 @media (orientation:portrait) and (width<700px){
   .ck.road .ck-next{max-width:calc(100% - 32px)}
   .ck.road .ck-status{top:auto;bottom:12px;right:12px}
+  .ck.road .ck-status span.ck-pill{display:none}
+  .ck.road .ck-exit{white-space:nowrap;margin-left:0;font-size:.85rem}
   .ck.road .ck-dock button{min-width:88px}
 }
 
