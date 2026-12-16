@@ -1,4 +1,4 @@
-const CACHE='rtc-shell-3.14-1e19fac55118';
+const CACHE='rtc-shell-3.14-seed-cwb-bjg-1';
 const MAP_CACHE='rtc-map-v1',MAP_HOST='tiles.openfreemap.org';
 // Mapa offline: blocos e glifos do cache primeiro (imutáveis por versão); estilo, TileJSON e sprites pela rede, com cache se cair ou demorar.
 const fromMap=url=>caches.open(MAP_CACHE).then(c=>c.match(url));
