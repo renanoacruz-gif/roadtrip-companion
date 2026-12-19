@@ -19,7 +19,8 @@
 .ck-sheet .actions{flex-direction:row-reverse;justify-content:flex-start}
 
 /* 5. Alvos de 44 px e letra legível no painel */
-.ck button.ck-pill{min-height:44px;padding:6px 12px}
+.ck button.ck-pill{position:relative}
+.ck button.ck-pill::after{content:"";position:absolute;inset:-8px -4px}
 .ck.road .ck-pill{font-size:.78rem}
 .ins-foot summary,.ins-foot .text-button,.ins.compact .ins-foot summary,.ins.compact .ins-foot .text-button{min-height:44px;font-size:.85rem}
 .ck .ri-alerts .text-button{min-height:44px;padding:0 4px;font-size:.85rem}
@@ -27,3 +28,5 @@
 /* 6. Coluna da direita do tablet dentro da tela */
 .ck.road .ck-panel{grid-template-columns:minmax(0,1fr);overflow-x:hidden}
 .ck.road .ck-panel>*{min-width:0}
+.ck.road .ck-eta{flex-wrap:wrap}
+.ck.road .ck-eta-side strong{white-space:normal}
