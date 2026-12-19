@@ -1,0 +1,33 @@
+/* RoadTrip 3.16: ajustes de toque e leitura pelas diretrizes da Apple (HIG e CarPlay) */
+
+/* 2. Campos sem zoom no iPhone: o Safari amplia a tela ao tocar em campo com menos de 16 px */
+@media (pointer:coarse){input,select,textarea{font-size:1rem}}
+.ck-sheet :where(input,select,textarea){font-size:1.0625rem}
+
+/* 3. Barra de ações: nada escondido atrás do SOS */
+.ck.road .ck-dock{flex-wrap:wrap;overflow:visible}
+.ck.road .ck-dock button{flex:1 1 auto;min-width:0;padding:0 12px}
+.ck.road .ck-dock .dock-main{min-width:150px}
+.ck.road .ck-dock .ck-sos{position:static;margin-left:0;box-shadow:none;flex:0 0 auto;min-width:110px}
+@media (orientation:portrait) and (width<700px){
+  .ck.road .ck-dock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .ck.road .ck-dock button,.ck.road .ck-dock .ck-sos{min-width:0;min-height:48px;padding:0 6px;font-size:.9rem}
+  .ck.road .ck-dock .dock-main{grid-column:span 2;min-width:0}
+}
+@media (orientation:portrait) and (width<420px){.ck.road .ck-dock button,.ck.road .ck-dock .ck-sos{font-size:.82rem;padding:0 4px}}
+
+/* 4. Folhas de registro: Cancelar à esquerda, ação principal no lado de fora (direita) */
+.ck-sheet .actions{flex-direction:row-reverse;justify-content:flex-start}
+
+/* 5. Alvos de 44 px e letra legível no painel */
+.ck button.ck-pill{position:relative}
+.ck button.ck-pill::after{content:"";position:absolute;inset:-8px -4px}
+.ck.road .ck-pill{font-size:.78rem}
+.ins-foot summary,.ins-foot .text-button,.ins.compact .ins-foot summary,.ins.compact .ins-foot .text-button{min-height:44px;font-size:.85rem}
+.ck .ri-alerts .text-button{min-height:44px;padding:0 4px;font-size:.85rem}
+
+/* 6. Coluna da direita do tablet dentro da tela */
+.ck.road .ck-panel{grid-template-columns:minmax(0,1fr);overflow-x:hidden}
+.ck.road .ck-panel>*{min-width:0}
+.ck.road .ck-eta{flex-wrap:wrap}
+.ck.road .ck-eta-side strong{white-space:normal}
