@@ -47,5 +47,7 @@ html[data-road=on][data-theme=dark] .ckmap-tools button:only-child{background:va
 }
 
 /* Correções de cor: item escolhido e linhas de menu legíveis ao tocar */
+@media (hover:hover){
 nav.trip-nav .nav-button.selected:hover{background:var(--accent-soft);color:var(--accent)}
 .more-row:hover{background:var(--surface-alt);color:var(--text)}
+}
