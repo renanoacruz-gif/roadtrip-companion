@@ -3,7 +3,8 @@
 .qm-go{display:flex;align-items:center;justify-content:flex-start;gap:14px;width:100%;min-height:64px;padding:12px 18px;border-radius:var(--ds-r-lg,18px);text-align:left;font-size:1.05rem;line-height:1.25}
 .qm-go svg{flex:0 0 auto}
 .qm-go span{display:grid;gap:2px;min-width:0}
-.qm-go small{font-size:.8rem;font-weight:500;opacity:.85}
+.qm-go small{color:inherit;font-size:.82rem;font-weight:500;opacity:.8}
+.qm-go strong{color:inherit;font:inherit;font-weight:700}
 .qm-busy{grid-template-columns:minmax(0,1fr) auto;align-items:center}
 .qm-busy button{min-height:48px;padding:0 16px}
 .qm-bar{position:relative;height:48px;border-radius:14px;background:var(--surface-alt);overflow:hidden}
